@@ -1,0 +1,7 @@
+package com.librarysystem.exceptions;
+
+public class BookUnavailableException extends LibraryException {
+    public BookUnavailableException(String message) {
+        super(message);
+    }
+}
